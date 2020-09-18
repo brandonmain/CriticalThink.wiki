@@ -10,4 +10,4 @@ One of the biggest issues we face today with content on the web is the sheer bre
 
 # How does it work?
 
-CriticalThink works by extracting a webpages content and then running the content through an artificial intelligence algorithm called Fakebox. The results returned are analyzed and displayed on the CriticalThink web browser extension. 
+CriticalThink works by extracting a webpages content and then running the content through an artificial intelligence algorithm called [Fakebox](https://machinebox.io/docs/fakebox). The results returned are analyzed and displayed on the CriticalThink web browser extension. 
